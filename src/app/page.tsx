@@ -1,5 +1,6 @@
 import Hero from "@/components/home/Hero";
 import Categories from "@/components/home/Categories";
+import HowItWorks from "@/components/home/HowItWorks";
 
 // FixMate homepage
 export default function Home() {
@@ -10,6 +11,9 @@ export default function Home() {
 
       {/* Popular Repair Categories */}
       <Categories/>
+
+      {/* How FixMate Works */}
+      <HowItWorks/>
 
     </main>
   );
